@@ -1,0 +1,35 @@
+name: Task
+description: "Sections: Outcome, Acceptance, Context."
+title: "Task: "
+type: Task
+body:
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Kind
+      options:
+        - change
+        - chore
+        - spike
+      default: 0
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Outcome
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Context
+      value: "Basis: <basis file>:<line>"
+    validations:
+      required: true

@@ -1,0 +1,23 @@
+name: Ask
+description: "Sections: Question, Options, Recommendation."
+title: "Ask: "
+type: Ask
+body:
+  - type: textarea
+    id: question
+    attributes:
+      label: Question
+    validations:
+      required: true
+  - type: textarea
+    id: options
+    attributes:
+      label: Options
+    validations:
+      required: true
+  - type: textarea
+    id: recommendation
+    attributes:
+      label: Recommendation
+    validations:
+      required: true

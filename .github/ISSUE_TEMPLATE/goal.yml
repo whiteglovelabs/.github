@@ -1,0 +1,41 @@
+name: Goal
+description: "Sections: Outcome, Metric, Target, Context."
+title: "Goal: "
+type: Goal
+body:
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Kind
+      options:
+        - product
+        - ladder
+        - target
+      default: 0
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Outcome
+    validations:
+      required: true
+  - type: textarea
+    id: metric
+    attributes:
+      label: Metric
+    validations:
+      required: true
+  - type: textarea
+    id: target
+    attributes:
+      label: Target
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Context
+      value: "Basis: <basis file>:<line>"
+    validations:
+      required: true

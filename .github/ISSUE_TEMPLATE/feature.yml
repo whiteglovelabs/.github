@@ -1,0 +1,33 @@
+name: Feature
+description: "Sections: Outcome, Acceptance, Context."
+title: "Feature: "
+type: Feature
+body:
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Kind
+      options:
+        - design
+      default: 0
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Outcome
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Context
+      value: "Basis: <basis file>:<line>"
+    validations:
+      required: true
