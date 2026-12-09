@@ -1,5 +1,5 @@
 name: Goal
-description: "Sections: Outcome, Metric, Target, Context."
+description: "Sections: Outcome, Verify, Paths."
 title: "Goal: "
 type: Goal
 body:
@@ -18,24 +18,23 @@ body:
     id: outcome
     attributes:
       label: Outcome
+      description: "one line: what is true when it is done"
     validations:
       required: true
   - type: textarea
-    id: metric
+    id: verify
     attributes:
-      label: Metric
+      label: Verify
+      description: "one runnable check: a command in a code span, `check <name>`, or
+        `measure <name>` with its bar"
+      value: "Verify: "
     validations:
       required: true
   - type: textarea
-    id: target
+    id: paths
     attributes:
-      label: Target
+      label: Paths
+      description: the folders or files it changes, one line
+      value: "Paths: "
     validations:
-      required: true
-  - type: textarea
-    id: context
-    attributes:
-      label: Context
-      value: "Basis: <basis file>:<line>"
-    validations:
-      required: true
+      required: false
