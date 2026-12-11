@@ -1,5 +1,5 @@
 name: Task
-description: "Sections: Outcome, Acceptance, Context."
+description: "Sections: Outcome, Verify, Paths."
 title: "Task: "
 type: Task
 body:
@@ -18,18 +18,23 @@ body:
     id: outcome
     attributes:
       label: Outcome
+      description: "one line: what is true when it is done"
     validations:
       required: true
   - type: textarea
-    id: acceptance
+    id: verify
     attributes:
-      label: Acceptance
+      label: Verify
+      description: "one runnable check: a command in a code span, `check <name>`, or
+        `measure <name>` with its bar"
+      value: "Verify: "
     validations:
       required: true
   - type: textarea
-    id: context
+    id: paths
     attributes:
-      label: Context
-      value: "Basis: <basis file>:<line>"
+      label: Paths
+      description: the folders or files it changes, one line
+      value: "Paths: "
     validations:
-      required: true
+      required: false
