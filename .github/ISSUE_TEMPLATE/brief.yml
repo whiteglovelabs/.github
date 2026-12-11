@@ -1,0 +1,62 @@
+name: Brief
+description: "Sections: Intent, Who, Why, Question, Known, Plan, Measure, Ends in."
+title: "Brief: "
+type: Brief
+body:
+  - type: textarea
+    id: intent
+    attributes:
+      label: Intent
+      description: what should be true when it is done, in one line
+    validations:
+      required: true
+  - type: textarea
+    id: who
+    attributes:
+      label: Who
+      description: who wants it and whom it serves
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why
+      description: the cause, and what it is worth
+    validations:
+      required: true
+  - type: textarea
+    id: question
+    attributes:
+      label: Question
+      description: the question the work must answer
+    validations:
+      required: true
+  - type: textarea
+    id: known
+    attributes:
+      label: Known
+      description: "what is already known: its Signals, evidence and prior items"
+    validations:
+      required: true
+  - type: textarea
+    id: plan
+    attributes:
+      label: Plan
+      description: the first plan, as steps
+    validations:
+      required: true
+  - type: textarea
+    id: measure
+    attributes:
+      label: Measure
+      description: how it is measured, with its bar
+    validations:
+      required: true
+  - type: textarea
+    id: ends-in
+    attributes:
+      label: Ends in
+      description: accepted (decomposed into Features and Bugs) or declined (a
+        knowledge entry)
+    validations:
+      required: true

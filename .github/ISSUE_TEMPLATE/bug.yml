@@ -1,5 +1,5 @@
 name: Bug
-description: "Sections: Observed, Expected, Evidence, Context, Acceptance."
+description: "Sections: Outcome, Verify, Paths."
 title: "Bug: "
 type: Bug
 body:
@@ -15,37 +15,26 @@ body:
     validations:
       required: true
   - type: textarea
-    id: observed
+    id: outcome
     attributes:
-      label: Observed
+      label: Outcome
+      description: "one line: what is true when it is done"
     validations:
       required: true
   - type: textarea
-    id: expected
+    id: verify
     attributes:
-      label: Expected
+      label: Verify
+      description: "one runnable check: a command in a code span, `check <name>`, or
+        `measure <name>` with its bar"
+      value: "Verify: "
     validations:
       required: true
   - type: textarea
-    id: evidence
+    id: paths
     attributes:
-      label: Evidence
+      label: Paths
+      description: the folders or files it changes, one line
+      value: "Paths: "
     validations:
-      required: true
-  - type: textarea
-    id: context
-    attributes:
-      label: Context
-      value: "Basis: <basis file>:<line>"
-    validations:
-      required: true
-  - type: textarea
-    id: acceptance
-    attributes:
-      label: Acceptance
-      value: |-
-        - Regression test: 
-        - Class check: 
-        - Line changed: 
-    validations:
-      required: true
+      required: false

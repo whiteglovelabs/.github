@@ -7,17 +7,20 @@ body:
     id: question
     attributes:
       label: Question
+      description: the one question only its assignee can answer
     validations:
       required: true
   - type: textarea
     id: options
     attributes:
       label: Options
+      description: the answers open to it, one per line
     validations:
       required: true
   - type: textarea
     id: recommendation
     attributes:
       label: Recommendation
+      description: the option the asker would take, and why
     validations:
       required: true

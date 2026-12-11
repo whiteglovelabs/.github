@@ -1,0 +1,42 @@
+name: Signal
+description: "Sections: Where, Text, Provenance."
+title: "Signal: "
+type: Signal
+body:
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Kind
+      options:
+        - defect
+        - friction
+        - idea
+        - risk
+        - opportunity
+        - refactor
+      default: 0
+    validations:
+      required: true
+  - type: textarea
+    id: where
+    attributes:
+      label: Where
+      description: "where it was seen: a path, an item, a run or a page"
+      value: "Where: "
+    validations:
+      required: true
+  - type: textarea
+    id: text
+    attributes:
+      label: Text
+      description: what was seen, as found; nothing closes it for being unclean
+    validations:
+      required: true
+  - type: textarea
+    id: provenance
+    attributes:
+      label: Provenance
+      description: who or what noticed it, and from what
+      value: "Provenance: "
+    validations:
+      required: false
