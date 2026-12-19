@@ -1,0 +1,63 @@
+name: Engagement
+description: "Starts a client engagement: the D:/WGL loop creates its private folder and runs the kick-off. Facts given here move into that folder and leave the issue."
+title: "Engagement: "
+type: Task
+body:
+  - type: textarea
+    id: client
+    attributes:
+      label: Client
+      description: "lowercase letters, digits and dashes: the folder clients/<client>"
+    validations:
+      required: true
+  - type: textarea
+    id: engagement
+    attributes:
+      label: Engagement
+      description: "lowercase letters, digits and dashes: the folder clients/<client>/<engagement>"
+    validations:
+      required: true
+  - type: textarea
+    id: contract
+    attributes:
+      label: Contract
+      description: the contract reference (task authorization, statement of work or order number)
+    validations:
+      required: true
+  - type: textarea
+    id: purpose
+    attributes:
+      label: Purpose
+      description: "one line: the engagement's purpose, line 1 of its CLAUDE.md"
+    validations:
+      required: true
+  - type: textarea
+    id: deliverables
+    attributes:
+      label: Deliverables
+      description: each deliverable with its date, one per line
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Sources
+      description: "where the client's files live: shared drive, mailbox, folder"
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Outcome
+      description: "one line: what is true when it is done"
+      value: "A working engagement folder from `newrepo.sh --client`, kicked off by skill `engagement-loop` (`references/setup.md`)."
+    validations:
+      required: true
+  - type: textarea
+    id: verify
+    attributes:
+      label: Verify
+      description: "one runnable check: a command in a code span, `check <name>`, or `measure <name>` with its bar"
+      value: "Verify: `test -f D:/WGL/clients/<client>/<engagement>/HANDOFF.md`"
+    validations:
+      required: true
