@@ -6,7 +6,8 @@ on:
 permissions: {contents: read}
 jobs:
   guard:
-    runs-on: ${{ vars.WGL_RUNS_ON }}
+    # A public repo runs GitHub-hosted (free): runner group local admits no public repo, so its job would wait until GitHub cancels it at 24 hours (wgl#1450).
+    runs-on: ${{ github.event.repository.private && vars.WGL_RUNS_ON || 'ubuntu-latest' }}
     timeout-minutes: 10
     env:
       GH_TOKEN: ${{ github.token }}
