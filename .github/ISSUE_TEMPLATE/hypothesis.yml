@@ -1,0 +1,33 @@
+name: Hypothesis
+description: "Sections: Bet, Kill bar, Clock, Measure."
+title: "Hypothesis: "
+type: Hypothesis
+body:
+  - type: textarea
+    id: bet
+    attributes:
+      label: Bet
+      description: "what we believe and will do about it, one line"
+    validations:
+      required: true
+  - type: textarea
+    id: kill-bar
+    attributes:
+      label: Kill bar
+      description: "the reading at which the bet is dropped"
+    validations:
+      required: true
+  - type: textarea
+    id: clock
+    attributes:
+      label: Clock
+      description: "when it is read: a date or an interval"
+    validations:
+      required: true
+  - type: textarea
+    id: measure
+    attributes:
+      label: Measure
+      description: "the production measure read, and where"
+    validations:
+      required: true
