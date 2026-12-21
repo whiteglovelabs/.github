@@ -1,0 +1,54 @@
+name: Bid
+description: "Sections: Closing date, Buyer, Reference, Verdict, Outcome."
+title: "Bid: "
+type: Bid
+body:
+  - type: textarea
+    id: closing
+    attributes:
+      label: Closing date
+      description: "when the bid closes"
+    validations:
+      required: true
+  - type: textarea
+    id: buyer
+    attributes:
+      label: Buyer
+      description: "who is buying"
+    validations:
+      required: true
+  - type: textarea
+    id: reference
+    attributes:
+      label: Reference
+      description: "the tender or solicitation number and link"
+    validations:
+      required: true
+  - type: dropdown
+    id: verdict
+    attributes:
+      label: Verdict
+      options:
+        - go
+        - partner
+        - respond
+    validations:
+      required: true
+  - type: dropdown
+    id: outcome
+    attributes:
+      label: Outcome
+      options:
+        - open
+        - won
+        - lost
+        - withdrawn
+    validations:
+      required: true
+  - type: textarea
+    id: reason
+    attributes:
+      label: Reason
+      description: "why it was won, lost or withdrawn; empty while open"
+    validations:
+      required: false

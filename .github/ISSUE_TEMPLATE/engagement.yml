@@ -1,0 +1,47 @@
+name: Engagement
+description: "Sections: Client, Engagement, Contract reference, Purpose, Deliverables and dates, Files."
+title: "Engagement: "
+type: Engagement
+body:
+  - type: textarea
+    id: client
+    attributes:
+      label: Client
+      description: "the client name only; client facts stay in the engagement repo"
+    validations:
+      required: true
+  - type: textarea
+    id: engagement
+    attributes:
+      label: Engagement
+      description: "the engagement name"
+    validations:
+      required: true
+  - type: textarea
+    id: contract
+    attributes:
+      label: Contract reference
+      description: "the contract or task order number"
+    validations:
+      required: true
+  - type: textarea
+    id: purpose
+    attributes:
+      label: Purpose
+      description: "what the contract delivers, one line"
+    validations:
+      required: true
+  - type: textarea
+    id: deliverables
+    attributes:
+      label: Deliverables and dates
+      description: "each deliverable with its due date, one per line"
+    validations:
+      required: true
+  - type: textarea
+    id: files
+    attributes:
+      label: Files
+      description: "where the client files live"
+    validations:
+      required: true
