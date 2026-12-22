@@ -1,5 +1,5 @@
 name: Brief
-description: "Sections: Intent, Who, Why, Question, Known, Plan, Measure, Ends in."
+description: "Sections: Intent, Who, Why, Question, Known, Plan, Do, Measure, Ends in."
 title: "Brief: "
 type: Brief
 body:
@@ -45,6 +45,13 @@ body:
       description: the first plan, as steps
     validations:
       required: true
+  - type: textarea
+    id: do
+    attributes:
+      label: Do
+      description: "the steps when there are two or more, each one that can be seen done: `- [ ] step`; whoever works it ticks them, so the item shows how far it is"
+    validations:
+      required: false
   - type: textarea
     id: measure
     attributes:
