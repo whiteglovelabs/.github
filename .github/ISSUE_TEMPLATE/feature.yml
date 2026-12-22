@@ -1,5 +1,5 @@
 name: Feature
-description: "Sections: Outcome, Verify, Paths."
+description: "Sections: Outcome, Do, Verify, Paths."
 title: "Feature: "
 type: Feature
 body:
@@ -19,6 +19,13 @@ body:
       description: "one line: what is true when it is done"
     validations:
       required: true
+  - type: textarea
+    id: do
+    attributes:
+      label: Do
+      description: "the steps when there are two or more, each one that can be seen done: `- [ ] step`; whoever works it ticks them, so the item shows how far it is"
+    validations:
+      required: false
   - type: textarea
     id: verify
     attributes:
