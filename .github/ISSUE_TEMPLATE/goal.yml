@@ -1,5 +1,5 @@
 name: Goal
-description: "Sections: Outcome, Verify, Paths."
+description: "Sections: Outcome, Metric, Target, Read, Verify, Paths."
 title: "Goal: "
 type: Goal
 body:
@@ -19,6 +19,29 @@ body:
     attributes:
       label: Outcome
       description: "one line: what is true when it is done"
+    validations:
+      required: true
+  - type: textarea
+    id: metric
+    attributes:
+      label: Metric
+      description: "one number: what is counted, over which window, its value today"
+    validations:
+      required: true
+  - type: textarea
+    id: target
+    attributes:
+      label: Target
+      description: the value that ends the Goal, and the date
+    validations:
+      required: true
+  - type: textarea
+    id: read
+    attributes:
+      label: Read
+      description: "the command that reads the number where the fact happens, in a
+        code span; its last line is JSON with value, target and unit"
+      value: "Read: "
     validations:
       required: true
   - type: textarea
