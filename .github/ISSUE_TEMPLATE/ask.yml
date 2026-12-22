@@ -1,5 +1,5 @@
 name: Ask
-description: "Sections: Question, Options, Recommendation."
+description: "Sections: Question, Doing, Why, Tried, Options, Recommendation, If declined."
 title: "Ask: "
 type: Ask
 body:
@@ -8,6 +8,27 @@ body:
     attributes:
       label: Question
       description: the one question only its assignee can answer
+    validations:
+      required: true
+  - type: textarea
+    id: doing
+    attributes:
+      label: Doing
+      description: what we were doing when this came up, in plain words for a reader who has not seen the work
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why
+      description: why it is needed, and why only its assignee can do it
+    validations:
+      required: true
+  - type: textarea
+    id: tried
+    attributes:
+      label: Tried
+      description: what was tried first, and what came of it
     validations:
       required: true
   - type: textarea
@@ -22,5 +43,12 @@ body:
     attributes:
       label: Recommendation
       description: the option the asker would take, and why
+    validations:
+      required: true
+  - type: textarea
+    id: declined
+    attributes:
+      label: If declined
+      description: what happens if the answer is no
     validations:
       required: true
