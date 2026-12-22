@@ -7,9 +7,13 @@ body:
     id: kind
     attributes:
       label: Kind
+      description: "what it leaves: a merged pull request; a new repository, package or engagement folder; a job that repeats by itself; a decision, rule or skill; an act outside git with its evidence; a measured number"
       options:
         - change
-        - chore
+        - folder
+        - job
+        - law
+        - act
         - spike
       default: 0
     validations:
