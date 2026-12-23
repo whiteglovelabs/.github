@@ -1,5 +1,5 @@
 name: Brief
-description: "Sections: Intent, Who, Why, Question, Known, Plan, Do, Measure, Ends in."
+description: "Sections: Intent, Who, Why, Question, Known, Claims, Plan, Do, Measure, Ends in."
 title: "Brief: "
 type: Brief
 body:
@@ -36,6 +36,13 @@ body:
     attributes:
       label: Known
       description: "what is already known: its Signals, evidence and prior items"
+    validations:
+      required: true
+  - type: textarea
+    id: claims
+    attributes:
+      label: Claims
+      description: "every claim that a person, agent, key, account or tool can or cannot reach or do something, checked per skill verify-claims: a table claim|state|source|snippet, state ran or read, source a URL, path:line or run id; or `none: <why>`"
     validations:
       required: true
   - type: textarea
