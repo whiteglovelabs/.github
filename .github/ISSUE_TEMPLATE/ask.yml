@@ -1,5 +1,5 @@
 name: Ask
-description: "Sections: Question, Doing, Why, Tried, Options, Recommendation, If declined."
+description: "Sections: Question, Doing, Why, Searched, Tried, Options, Recommendation, If declined."
 title: "Ask: "
 type: Ask
 body:
@@ -22,6 +22,13 @@ body:
     attributes:
       label: Why
       description: why it is needed, and why only its assignee can do it
+    validations:
+      required: true
+  - type: textarea
+    id: searched
+    attributes:
+      label: Searched
+      description: "what was searched for the answer and what came of it, one line each - `repos: ...`, `mail: ...`, `documents: ...`; or `none: <why>` when only an act is asked, no fact"
     validations:
       required: true
   - type: textarea
