@@ -24,8 +24,8 @@ body:
     attributes:
       label: Verify
       placeholder: "Verify: `node scripts/speed.mjs` prints no page over 2 s"
-      description: "one runnable check: a command in a code span, `check <name>`, or
-        `measure <name>` with its bar"
+      description: "a `command` and its output, seen to fail first; or a number, now and
+        target; or a blind judge"
     validations:
       required: true
   - type: textarea
