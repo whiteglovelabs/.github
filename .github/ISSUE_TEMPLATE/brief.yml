@@ -71,7 +71,7 @@ body:
     id: ends-in
     attributes:
       label: Ends in
-      placeholder: "a decision with its number and date, and the Task that builds it; or declined, with a knowledge note"
+      placeholder: "accepted: one Feature, its parts filed under it; or declined: a knowledge entry that says what was tried and what it cost"
       description: accepted (decomposed into Features and Bugs) or declined (a
         knowledge entry)
     validations:
