@@ -28,7 +28,7 @@ body:
     id: searched
     attributes:
       label: Searched
-      description: "what was searched for the answer and what came of it, one line each - `repos: ...`, `mail: ...`, `documents: ...`; or `none: <why>` when only an act is asked, no fact. Always `live: ...`: the access we hold and the present value of what would change, read now and with what"
+      description: "what was searched for the answer and what came of it, one line each - `repos: ...`, `mail: ...`, `documents: ...`, `owner: ...` (his own mailboxes, personal GitHub and papers on his PC, for a question about his past, contracts or contacts; else `owner: none, <why>`); or `none: <why>` when only an act is asked, no fact. Always `live: ...`: the access we hold and the present value of what would change, read now and with what"
     validations:
       required: true
   - type: textarea
