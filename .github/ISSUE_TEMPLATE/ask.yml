@@ -8,13 +8,15 @@ body:
     attributes:
       label: Question
       description: the one question only its assignee can answer
+      placeholder: "Will you sign in to <service> once before <day>, so that <what it opens> works?"
     validations:
       required: true
   - type: textarea
     id: doing
     attributes:
       label: Doing
-      description: what we were doing when this came up, in plain words for a reader who has not seen the work
+      description: "the acts asked of the reader, one `- [ ]` line each, done on a phone, with its link and how long it takes; then what they need to know first, in plain words for someone who has not seen the work"
+      placeholder: "- [ ] [Open <service> and sign in](<link that opens on a phone>) (2 min)\n- [ ] Comment \"done\" here"
     validations:
       required: true
   - type: textarea
@@ -22,6 +24,7 @@ body:
     attributes:
       label: Why
       description: why it is needed, and why only its assignee can do it
+      placeholder: "Nobody else holds this sign-in. Until then <what stands still, and for whom>."
     validations:
       required: true
   - type: textarea
@@ -29,6 +32,7 @@ body:
     attributes:
       label: Searched
       description: "what was searched for the answer and what came of it, one line each - `repos: ...`, `mail: ...`, `documents: ...`, `owner: ...` (his own mailboxes, personal GitHub and papers on his PC, for a question about his past, contracts or contacts; else `owner: none, <why>`); or `none: <why>` when only an act is asked, no fact. Always `live: ...`: the access we hold and the present value of what would change, read now and with what"
+      placeholder: "repos: <where you looked, and what came of it>\nmail: <the same>\ndocuments: <the same>\nowner: none, it asks an act and no fact of his past\nlive: the token was read on <day>: expired"
     validations:
       required: true
   - type: textarea
@@ -36,6 +40,7 @@ body:
     attributes:
       label: Tried
       description: what was tried first, and what came of it
+      placeholder: "<What you did yourself, and where it stopped>"
     validations:
       required: true
   - type: textarea
@@ -43,6 +48,7 @@ body:
     attributes:
       label: Options
       description: the answers open to it, one per line
+      placeholder: "1. Yes, on a phone in 2 minutes. 2. Someone else signs in: <who>. 3. No."
     validations:
       required: true
   - type: textarea
@@ -50,6 +56,7 @@ body:
     attributes:
       label: Recommendation
       description: the option the asker would take, and why
+      placeholder: "Option 1, because <why>."
     validations:
       required: true
   - type: textarea
@@ -57,5 +64,6 @@ body:
     attributes:
       label: If declined
       description: what happens if the answer is no
+      placeholder: "<What then stays undone, and what we do in its place>"
     validations:
       required: true
