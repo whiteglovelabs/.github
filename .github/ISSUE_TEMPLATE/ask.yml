@@ -1,5 +1,5 @@
 name: Ask
-description: "Sections: Question, Doing, Why, Searched, Tried, Options, Recommendation, If declined."
+description: "An act or a spend only the owner can settle, tried first. A choice between our own ways, or a yes to what is already intended, is yours to make."
 title: "Ask: "
 type: Ask
 body:

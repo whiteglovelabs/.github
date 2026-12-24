@@ -1,5 +1,5 @@
 name: Brief
-description: "Sections: Intent, Who, Why, Question, Known, Claims, Plan, Do, Measure, Ends in."
+description: "A question to settle before anyone builds: what is new, costly or complex for the folder. If you know what to do, file the Task; what you can look up now is no item."
 title: "Brief: "
 type: Brief
 body:
@@ -28,6 +28,7 @@ body:
     id: question
     attributes:
       label: Question
+      placeholder: "Which reviewer may approve a change that an agent wrote in a product repository?"
       description: the question the work must answer
     validations:
       required: true
@@ -70,6 +71,7 @@ body:
     id: ends-in
     attributes:
       label: Ends in
+      placeholder: "a decision with its number and date, and the Task that builds it; or declined, with a knowledge note"
       description: accepted (decomposed into Features and Bugs) or declined (a
         knowledge entry)
     validations:

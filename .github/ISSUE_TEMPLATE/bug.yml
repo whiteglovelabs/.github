@@ -1,5 +1,5 @@
 name: Bug
-description: "Sections: Outcome, Do, Verify, Paths."
+description: "Something that worked or was promised is broken now, seen in a run, a page or a commit. A better way of doing it is a Task; a fault you can mend in this turn needs no item."
 title: "Bug: "
 type: Bug
 body:
@@ -18,6 +18,7 @@ body:
     id: outcome
     attributes:
       label: Outcome
+      placeholder: "A deploy tries `npx convex deploy` once more after a pause, so one passing error of the vendor no longer leaves a merged change undeployed"
       description: "one line: what is true when it is done"
     validations:
       required: true
@@ -25,6 +26,7 @@ body:
     id: do
     attributes:
       label: Do
+      placeholder: "- [ ] The build script retries once, and still ends with the error when it stays\n- [ ] A test with a command that fails once, and one that always fails"
       description: "the steps when there are two or more, each one that can be seen done: `- [ ] step`; whoever works it ticks them, so the item shows how far it is"
     validations:
       required: false
@@ -32,16 +34,24 @@ body:
     id: verify
     attributes:
       label: Verify
+      placeholder: "Verify: `node --test scripts/deploy.test.mjs`, and the next production deploy is READY"
       description: "one runnable check: a command in a code span, `check <name>`, or
         `measure <name>` with its bar"
-      value: "Verify: "
     validations:
       required: true
   - type: textarea
     id: paths
     attributes:
       label: Paths
+      placeholder: "Paths: vercel.json, scripts/deploy.mjs"
       description: the folders or files it changes, one line
-      value: "Paths: "
+    validations:
+      required: false
+  - type: textarea
+    id: source
+    attributes:
+      label: Source
+      placeholder: "commit <sha>, <repo>#<n>, run <number>, session <8 characters> or a link: where it was really seen"
+      description: "where it was seen, so that a reader can look it up"
     validations:
       required: false
