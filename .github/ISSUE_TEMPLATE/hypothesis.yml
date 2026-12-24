@@ -1,5 +1,5 @@
 name: Hypothesis
-description: "Sections: Bet, Kill bar, Clock, Measure."
+description: "A bet that a number decides by a date, because its worth is a guess. Without a number or a date it is a Task or a Brief."
 title: "Hypothesis: "
 type: Hypothesis
 body:
@@ -7,6 +7,7 @@ body:
     id: bet
     attributes:
       label: Bet
+      placeholder: "More visitors open the form when the page shows the price before it"
       description: "what we believe and will do about it, one line"
     validations:
       required: true
@@ -14,6 +15,7 @@ body:
     id: kill-bar
     attributes:
       label: Kill bar
+      placeholder: "under 4% on that day: the price moves back below the form"
       description: "the reading at which the bet is dropped"
     validations:
       required: true
@@ -21,6 +23,7 @@ body:
     id: clock
     attributes:
       label: Clock
+      placeholder: "2027-01-15"
       description: "when it is read: a date or an interval"
     validations:
       required: true
@@ -28,6 +31,7 @@ body:
     id: measure
     attributes:
       label: Measure
+      placeholder: "visitors who open the form, of those who see the page: from 3% (2026-12-01) to 6% by 2027-01-15, read by `node scripts/form.mjs 30`"
       description: "the production measure read, and where"
     validations:
       required: true

@@ -1,5 +1,5 @@
 name: Bid
-description: "Sections: Closing date, Buyer, Reference, Verdict, Outcome."
+description: "A public notice to answer by its closing date. Checking the notice is a step of its Bid, never an item of its own."
 title: "Bid: "
 type: Bid
 body:

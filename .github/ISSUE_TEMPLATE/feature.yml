@@ -1,5 +1,5 @@
 name: Feature
-description: "Sections: Outcome, Do, Verify, Paths."
+description: "One outcome too large for one session: parts that others work beside it for an hour or more, or that wait on something. If one session can carry it, file a Task with steps."
 title: "Feature: "
 type: Feature
 body:
@@ -7,6 +7,7 @@ body:
     id: outcome
     attributes:
       label: Outcome
+      placeholder: "Every page of the site opens within two seconds on a phone"
       description: "one line: what is true when it is done"
     validations:
       required: true
@@ -14,6 +15,7 @@ body:
     id: do
     attributes:
       label: Do
+      placeholder: "- [ ] The slowest pages are measured and listed here\n- [ ] Images and fonts, beside the queries of the pages\n- [ ] A bound in the gate that refuses a slower page"
       description: "the steps when there are two or more, each one that can be seen done: `- [ ] step`; whoever works it ticks them, so the item shows how far it is"
     validations:
       required: false
@@ -21,16 +23,16 @@ body:
     id: verify
     attributes:
       label: Verify
+      placeholder: "Verify: `node scripts/speed.mjs` prints no page over 2 s"
       description: "one runnable check: a command in a code span, `check <name>`, or
         `measure <name>` with its bar"
-      value: "Verify: "
     validations:
       required: true
   - type: textarea
     id: paths
     attributes:
       label: Paths
+      placeholder: "Paths: app, scripts/speed.mjs"
       description: the folders or files it changes, one line
-      value: "Paths: "
     validations:
       required: false

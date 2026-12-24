@@ -1,5 +1,5 @@
 name: Goal
-description: "Sections: Outcome, Metric, Target, Read, Verify, Paths."
+description: "A number of the business to move, read by code each week. Rare. Something to build or a state to reach is a Feature under a Goal."
 title: "Goal: "
 type: Goal
 body:
