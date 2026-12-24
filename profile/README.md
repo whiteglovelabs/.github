@@ -19,6 +19,6 @@ We set up AI for public-sector teams and smaller firms, from Ottawa. We publish 
 - [Our AI guardrails found missing evidence in 118 of 130 past answers](https://www.whiteglovelabs.ai/insights/new-rules-old-ai-answers?utm_source=github&utm_medium=profile&utm_campaign=marketing-77)
 - [Our AI marked 128 items as leads and gave us nobody to write to](https://www.whiteglovelabs.ai/insights/who-reads-what-your-ai-scores?utm_source=github&utm_medium=profile&utm_campaign=marketing-25)
 
-Most read this month: [Designing for Canadian AI sovereignty](https://www.whiteglovelabs.ai/insights/designing-for-canadian-ai-sovereignty?utm_source=github&utm_medium=profile&utm_campaign=company-1928).
+Our most read article in December 2026: [Designing for Canadian AI sovereignty](https://www.whiteglovelabs.ai/insights/designing-for-canadian-ai-sovereignty?utm_source=github&utm_medium=profile&utm_campaign=company-1928).
 
 All of them: [whiteglovelabs.ai/insights](https://www.whiteglovelabs.ai/insights?utm_source=github&utm_medium=profile&utm_campaign=marketing-93), or by [feed](https://www.whiteglovelabs.ai/insights/feed.xml).
