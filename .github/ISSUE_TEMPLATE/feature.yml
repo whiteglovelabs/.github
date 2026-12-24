@@ -3,15 +3,6 @@ description: "Sections: Outcome, Do, Verify, Paths."
 title: "Feature: "
 type: Feature
 body:
-  - type: dropdown
-    id: kind
-    attributes:
-      label: Kind
-      options:
-        - design
-      default: 0
-    validations:
-      required: true
   - type: textarea
     id: outcome
     attributes:

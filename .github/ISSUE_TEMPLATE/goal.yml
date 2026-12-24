@@ -3,17 +3,6 @@ description: "Sections: Outcome, Metric, Target, Read, Verify, Paths."
 title: "Goal: "
 type: Goal
 body:
-  - type: dropdown
-    id: kind
-    attributes:
-      label: Kind
-      options:
-        - product
-        - ladder
-        - target
-      default: 0
-    validations:
-      required: true
   - type: textarea
     id: outcome
     attributes:
