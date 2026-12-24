@@ -1,0 +1,24 @@
+# White Glove Labs
+
+We set up AI for public-sector teams and smaller firms, from Ottawa. We publish what we count and what we get wrong, with the numbers and the files.
+
+*Nous mettons l'IA en place pour des équipes du secteur public et des PME, à partir d'Ottawa. [Nos articles en français](https://www.whiteglovelabs.ai/fr/insights?utm_source=github&utm_medium=profile&utm_campaign=marketing-93).*
+
+## Files you can use
+
+- [Federal AI, IT contracts and CPCSC in Canada](https://github.com/whiteglovelabs/canada-federal-ai-it-lists): 98 requirements of ITSP.10.171, 246 suppliers on the AI Source List, 42 federal AI impact assessments, 943 federal IT contracts that end in 2027, and who bids on Quebec tenders by trade. CSV, English and French, CC BY 4.0.
+- [Agents that stop](https://github.com/whiteglovelabs/agents-that-stop): four small patterns that keep coding agents from leaving programs running. MIT.
+
+## What we measured
+
+- [Outside firms rarely bid in Quebec. When they do, they win their even share.](https://www.whiteglovelabs.ai/insights/quebec-tenders-from-outside?utm_source=github&utm_medium=profile&utm_campaign=marketing-98)
+- [A role prompt won 10 of 12 tasks. Its lead vanished on a second run.](https://www.whiteglovelabs.ai/insights/role-prompts-for-ai-agents?utm_source=github&utm_medium=profile&utm_campaign=marketing-95)
+- [Our AI email assistant wrote 1 reply in 60 fit to send](https://www.whiteglovelabs.ai/insights/ai-email-assistant-real-mail?utm_source=github&utm_medium=profile&utm_campaign=marketing-96)
+- [Only one federal contract cites Canada's AI Source List number](https://www.whiteglovelabs.ai/insights/ai-source-list-contracts?utm_source=github&utm_medium=profile&utm_campaign=marketing-94)
+- [CPCSC Level 2 has 98 requirements. Of those, 50 leave decisions open.](https://www.whiteglovelabs.ai/insights/itsp-10-171-checklist?utm_source=github&utm_medium=profile&utm_campaign=marketing-97)
+- [Our AI guardrails found missing evidence in 118 of 130 past answers](https://www.whiteglovelabs.ai/insights/new-rules-old-ai-answers?utm_source=github&utm_medium=profile&utm_campaign=marketing-77)
+- [Our AI marked 128 items as leads and gave us nobody to write to](https://www.whiteglovelabs.ai/insights/who-reads-what-your-ai-scores?utm_source=github&utm_medium=profile&utm_campaign=marketing-25)
+
+Our most read article in December 2026: [Designing for Canadian AI sovereignty](https://www.whiteglovelabs.ai/insights/designing-for-canadian-ai-sovereignty?utm_source=github&utm_medium=profile&utm_campaign=company-1928).
+
+All of them: [whiteglovelabs.ai/insights](https://www.whiteglovelabs.ai/insights?utm_source=github&utm_medium=profile&utm_campaign=marketing-93), or by [feed](https://www.whiteglovelabs.ai/insights/feed.xml).
