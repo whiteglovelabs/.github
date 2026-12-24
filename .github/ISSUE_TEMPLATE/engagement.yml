@@ -1,5 +1,5 @@
 name: Engagement
-description: "Sections: Client, Engagement, Contract reference, Purpose, Deliverables and dates, Files."
+description: "A client contract to start delivering. Work inside an engagement is a Task with its folder as Node."
 title: "Engagement: "
 type: Engagement
 body:

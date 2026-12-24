@@ -1,5 +1,5 @@
 name: Task
-description: "Sections: Outcome, Do, Verify, Paths."
+description: "One outcome that one session carries to its end, its steps in Do. A step of an open item is a line there. Broken now: a Bug. What you can fix in this turn: fix it, file nothing."
 title: "Task: "
 type: Task
 body:
@@ -20,6 +20,7 @@ body:
     id: outcome
     attributes:
       label: Outcome
+      placeholder: "The filing door refuses a Verify line that pipes into `grep -q`, or names a filter that matches no project"
       description: "one line: what is true when it is done"
     validations:
       required: true
@@ -27,6 +28,7 @@ body:
     id: do
     attributes:
       label: Do
+      placeholder: "- [ ] The door reads the command of Verify and says why it would pass for a wrong reason\n- [ ] A test holds each of the forms that passed so"
       description: "the steps when there are two or more, each one that can be seen done: `- [ ] step`; whoever works it ticks them, so the item shows how far it is"
     validations:
       required: false
@@ -34,16 +36,24 @@ body:
     id: verify
     attributes:
       label: Verify
+      placeholder: "Verify: `node --test packages/queue/file.test.mjs`"
       description: "one runnable check: a command in a code span, `check <name>`, or
         `measure <name>` with its bar"
-      value: "Verify: "
     validations:
       required: true
   - type: textarea
     id: paths
     attributes:
       label: Paths
+      placeholder: "Paths: packages/queue"
       description: the folders or files it changes, one line
-      value: "Paths: "
+    validations:
+      required: false
+  - type: textarea
+    id: source
+    attributes:
+      label: Source
+      placeholder: "commit <sha>, <repo>#<n>, run <number>, session <8 characters> or a link: where it was really seen"
+      description: "where it was seen, so that a reader can look it up"
     validations:
       required: false
