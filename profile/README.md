@@ -8,9 +8,12 @@ We set up AI for public-sector teams and smaller firms, from Ottawa. We publish 
 
 - [Federal AI, IT contracts and CPCSC in Canada](https://github.com/whiteglovelabs/canada-federal-ai-it-lists): 98 requirements of ITSP.10.171, 246 suppliers on the AI Source List, 42 federal AI impact assessments, 943 federal IT contracts that end in 2027, and who bids on Quebec tenders by trade. CSV, English and French, CC BY 4.0.
 - [Agents that stop](https://github.com/whiteglovelabs/agents-that-stop): four small patterns that keep coding agents from leaving programs running. MIT.
+- [What Claude Code sends before your first word](https://github.com/whiteglovelabs/claude-code-start-tokens): a script that measures your own setup, and the counts of every setting we tried. MIT.
+- [How many firms bid?](https://www.whiteglovelabs.ai/federal-contracts?utm_source=github&utm_medium=profile&utm_campaign=company-3150): a free page on federal contracts in 42 trades, in English and French.
 
 ## What we measured
 
+- [Claude Code used 35,865 tokens to answer "hi". We cut that by 62%.](https://www.whiteglovelabs.ai/insights/claude-code-start-tokens?utm_source=github&utm_medium=profile&utm_campaign=marketing-93)
 - [Outside firms rarely bid in Quebec. When they do, they win their even share.](https://www.whiteglovelabs.ai/insights/quebec-tenders-from-outside?utm_source=github&utm_medium=profile&utm_campaign=marketing-98)
 - [A role prompt won 10 of 12 tasks. Its lead vanished on a second run.](https://www.whiteglovelabs.ai/insights/role-prompts-for-ai-agents?utm_source=github&utm_medium=profile&utm_campaign=marketing-95)
 - [Our AI email assistant wrote 1 reply in 60 fit to send](https://www.whiteglovelabs.ai/insights/ai-email-assistant-real-mail?utm_source=github&utm_medium=profile&utm_campaign=marketing-96)
