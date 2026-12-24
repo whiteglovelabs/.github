@@ -35,8 +35,8 @@ body:
     attributes:
       label: Verify
       placeholder: "Verify: `node --test scripts/deploy.test.mjs`, and the next production deploy is READY"
-      description: "one runnable check: a command in a code span, `check <name>`, or
-        `measure <name>` with its bar"
+      description: "a `command` and its output, seen to fail first; or a number, now and
+        target; or a blind judge"
     validations:
       required: true
   - type: textarea

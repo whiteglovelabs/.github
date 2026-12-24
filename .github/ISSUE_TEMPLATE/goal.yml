@@ -37,16 +37,8 @@ body:
     id: verify
     attributes:
       label: Verify
-      description: "one runnable check: a command in a code span, `check <name>`, or
-        `measure <name>` with its bar"
+      description: "a `command` and its output, seen to fail first; or a number, now and
+        target; or a blind judge"
       value: "Verify: "
     validations:
       required: true
-  - type: textarea
-    id: paths
-    attributes:
-      label: Paths
-      description: the folders or files it changes, one line
-      value: "Paths: "
-    validations:
-      required: false
