@@ -7,6 +7,6 @@ Blast radius: <what it touches and who reads it: paths, consumers of anything de
 Tested: <the command run and its result, and why that kind of test is enough here; or none: <reason>>
 Enforcement: <the test, lint rule, type, schema, hook or gate this change added to block the class; required when it closes a Bug, else none>
 Review focus: <where a reviewer should look hardest>
-Measure: <metric and target> by <YYYY-MM-DD>
+Measure: <what> from <now> to <target> by <YYYY-MM-DD>: <command that reads it; `<now>` is read on real runs, required when it changes a job or a workflow>
 
 Follow-ups are issues filed under the same parent and linked here; a pull request has no "next" line. Frictions and ideas are Signals, filed, not listed here.
