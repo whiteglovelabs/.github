@@ -4,6 +4,14 @@ We set up AI for public-sector teams and smaller firms, from Ottawa. We publish 
 
 *Nous mettons l'IA en place pour des équipes du secteur public et des PME, à partir d'Ottawa. [Nos articles en français](https://www.whiteglovelabs.ai/fr/insights?utm_source=github&utm_medium=profile&utm_campaign=marketing-93).*
 
+## What we do
+
+- [Choose the first job, build the agent, keep it running](https://www.whiteglovelabs.ai/services?utm_source=github&utm_medium=profile&utm_campaign=company-3280): eight engagements, with how long each takes and what you hold at the end.
+- [AI agents for government](https://www.whiteglovelabs.ai/government?utm_source=github&utm_medium=profile&utm_campaign=company-3280): how a department buys from us, and the controls that fit its rules.
+- [Our work](https://www.whiteglovelabs.ai/work?utm_source=github&utm_medium=profile&utm_campaign=company-3280): four builds, each told from the situation to what changed.
+- [Open public tenders](https://www.whiteglovelabs.ai/open-bids?utm_source=github&utm_medium=profile&utm_campaign=company-3280): what is open in your trade, how many firms bid and who won.
+- [Talk to a founder for 30 minutes](https://www.whiteglovelabs.ai/book?utm_source=github&utm_medium=profile&utm_campaign=company-3280).
+
 ## Files you can use
 
 - [Federal AI, IT contracts and CPCSC in Canada](https://github.com/whiteglovelabs/canada-federal-ai-it-lists): 98 requirements of ITSP.10.171, 246 suppliers on the AI Source List, 42 federal AI impact assessments, 943 federal IT contracts that end in 2027, and who bids on Quebec tenders by trade. CSV, English and French, CC BY 4.0.
