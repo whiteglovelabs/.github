@@ -24,7 +24,7 @@ We set up AI agents for public-sector teams and smaller firms, from Ottawa, and 
 - [Claude Code used 35,865 tokens to answer "hi". We cut that by 62%.](https://www.whiteglovelabs.ai/insights/claude-code-start-tokens?utm_source=github&utm_medium=profile&utm_campaign=marketing-93)
 - [Outside firms rarely bid in Quebec. When they do, they win their even share.](https://www.whiteglovelabs.ai/insights/quebec-tenders-from-outside?utm_source=github&utm_medium=profile&utm_campaign=marketing-98)
 - [A role prompt won 10 of 12 tasks. Its lead vanished on a second run.](https://www.whiteglovelabs.ai/insights/role-prompts-for-ai-agents?utm_source=github&utm_medium=profile&utm_campaign=marketing-95)
-- [Test an AI email assistant on your own mail before you buy](https://www.whiteglovelabs.ai/insights/ai-email-assistant-real-mail?utm_source=github&utm_medium=profile&utm_campaign=marketing-96)
+- [Get better AI email drafts by having the assistant ask one question: 58 usable of 200, up from 36](https://www.whiteglovelabs.ai/insights/ai-email-assistant-real-mail?utm_source=github&utm_medium=profile&utm_campaign=marketing-96)
 - [Only one federal contract cites Canada's AI Source List number](https://www.whiteglovelabs.ai/insights/ai-source-list-contracts?utm_source=github&utm_medium=profile&utm_campaign=marketing-94)
 - [CPCSC Level 2 has 98 requirements. Of those, 50 leave decisions open.](https://www.whiteglovelabs.ai/insights/itsp-10-171-checklist?utm_source=github&utm_medium=profile&utm_campaign=marketing-97)
 - [Our AI guardrails found missing evidence in 118 of 130 past answers](https://www.whiteglovelabs.ai/insights/new-rules-old-ai-answers?utm_source=github&utm_medium=profile&utm_campaign=marketing-77)
