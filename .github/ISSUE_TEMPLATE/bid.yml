@@ -7,7 +7,8 @@ body:
     id: closing
     attributes:
       label: Closing date
-      description: "when the bid closes"
+      description: "the day the notice gives, with the page or file you read it in; or `unknown: <where you looked>`, and then no `(due ...)` in the title"
+      placeholder: "2027-01-12, read at https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/<number>"
     validations:
       required: true
   - type: textarea
