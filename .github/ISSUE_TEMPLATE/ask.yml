@@ -47,8 +47,8 @@ body:
     id: options
     attributes:
       label: Options
-      description: the answers open to it, one per line
-      placeholder: "1. Yes, on a phone in 2 minutes. 2. Someone else signs in: <who>. 3. No."
+      description: the answers open to it, each on a line of its own, since each becomes a button
+      placeholder: "1. Yes, on a phone in 2 minutes\n2. Someone else signs in: <who>\n3. No"
     validations:
       required: true
   - type: textarea
@@ -60,10 +60,18 @@ body:
     validations:
       required: true
   - type: textarea
+    id: yes-brings
+    attributes:
+      label: If yes
+      description: what follows from a yes, in one sentence
+      placeholder: "<What the person gets, or who can go on with what>"
+    validations:
+      required: true
+  - type: textarea
     id: declined
     attributes:
       label: If declined
-      description: what happens if the answer is no
+      description: what follows from a no, in one sentence
       placeholder: "<What then stays undone, and what we do in its place>"
     validations:
       required: true
