@@ -20,6 +20,12 @@ body:
     validations:
       required: true
   - type: textarea
+    id: see-it
+    attributes:
+      label: See it
+      description: "the thing itself, to open on a phone: the mail as it lands, the page, the file, the screen before and after; made by `org page <file> --ask <repo>`. With nothing to look at, the one line `Nothing to look at.`"
+      placeholder: "To: <who receives it>\n- [<what it is>](<the link org page printed, or a page of our site>)"
+  - type: textarea
     id: why
     attributes:
       label: Why
